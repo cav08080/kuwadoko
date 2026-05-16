@@ -1,0 +1,6 @@
+requests
+tweepy>=4.14
+Pillow
+pillow-heif
+google-api-python-client
+google-auth

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+*.log
+# Service account JSON keys — NEVER commit
+*-credentials.json
+*service-account*.json
+rd-math-review-*.json
+*.sa.json
